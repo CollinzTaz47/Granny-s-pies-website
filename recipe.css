@@ -1,0 +1,151 @@
+body{
+    background-color: white;
+    font-family: verdana, Arial, sans-serif;
+    margin: 20px; 
+}
+
+h1{
+    
+    background-image: url("..images/silverware.jpg");
+    background-repeat: repeat;
+    background: #F0F0F0;
+    color: #6da014;
+    font-size: 22pt;
+    font-weight: bold;
+    font-family: Georgia, Garamond serif;
+    letter-spacing: 4px;
+    text-decoration: underline;
+}
+
+.grand{
+    text-align: center;
+}
+a{
+    color: #6da014;
+}
+blockquote{
+    background-color: #ffffA8;
+    font-style: italic;
+    padding: 10px;
+}
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f8f8f8;
+    color:#333;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.5),
+               rgba(0,0,0,0.5)),
+               url("images/pie-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    height:80vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:700px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#A4A400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#8a8a00;
+    transform:translateY(-3px);
+}
+
+.features{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.feature-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+.about,
+.cta{
+    padding:70px 10%;
+    text-align:center;
+}
+
+.cta{
+    background:#A4A400;
+    color:white;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#A4A400;
+}
+.wel{
+    background-color: transparent;
+    text-decoration: none;
+    color: #b7b716;
+}
+.log{
+    padding: 0%;
+    margin: 2%;
+    border-radius: 20px;
+}
